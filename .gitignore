@@ -1,0 +1,41 @@
+# Archivos de compilación
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+
+# Configuración local
+*.user
+*.suo
+.vscode/
+.idea/
+*.sln.docstates
+*.vs/
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.swp
+TestResults/
+coverage/
+
+# Archivos de publicación
+publish/
+*.dbmdl
+*.bak
+
+# Secretos y configuración sensible
+.env
+secrets.json
+appsettings.*.json  # Solo si contienen datos sensibles
+
+# Paquetes y dependencias
+packages/
+*.nupkg
+project.lock.json
+
+# Sistema operativo
+*.DS_Store
+Thumbs.db
